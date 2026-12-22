@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="178" viewBox="0 0 290 178" role="img" aria-label="Mini Hesap">
+  <defs>
+    <clipPath id="clip-mini">
+      <rect x="0.75" y="0.75" width="288.5" height="176.5" rx="18"/>
+    </clipPath>
+    <radialGradient id="glow-mini" cx="85%" cy="15%" r="72%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0f121a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#clip-mini)">
+    <rect width="290" height="178" fill="#0f121a"/>
+    <rect width="290" height="178" fill="url(#glow-mini)"/>
+
+    <!-- Top badge & arrow -->
+    <text x="22" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#7ab3ff">Mobile &amp; Web · Offline-First</text>
+    <path d="M257 34 L266 25 M259 25 H266 V32" fill="none" stroke="#6c7587" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Title -->
+    <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.6" fill="#f4f6fa">Mini Hesap</text>
+
+    <!-- 2-line crisp description -->
+    <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9aa3b2">Offline trade ledger with tare deduction,</text>
+    <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9aa3b2">custom pricing, PDF receipts &amp; CSV export.</text>
+
+    <!-- Divider & Stack -->
+    <line x1="22" y1="138" x2="268" y2="138" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="22" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6c7587">TS · React Native · Expo</text>
+    <text x="268" y="159" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f4f6fa">Launch</text>
+  </g>
+  <rect x="0.75" y="0.75" width="288.5" height="176.5" rx="18" fill="none" stroke="rgba(255,255,255,0.11)" stroke-width="1.2"/>
+</svg>

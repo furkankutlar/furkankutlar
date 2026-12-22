@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-label="Furkan Kutlar — Software Developer">
+  <defs>
+    <clipPath id="clip-hero">
+      <rect x="0.75" y="0.75" width="898.5" height="274.5" rx="22"/>
+    </clipPath>
+    <linearGradient id="name-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bed3f2"/>
+    </linearGradient>
+    <linearGradient id="silk-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="silk-b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#1d4ed8" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="76%" cy="32%" r="54%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0a0c11" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blur-fine" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clip-hero)">
+    <rect width="900" height="276" fill="#0a0c11"/>
+    <rect width="900" height="276" fill="url(#aura)"/>
+
+    <!-- Volumetric liquid-silk ribbons echoing furkankutlar.github.io WebGL hero -->
+    <g filter="url(#blur-soft)">
+      <path d="M 380 -40 C 520 80, 620 -20, 760 110 C 830 175, 880 120, 960 170 L 960 320 L 380 320 Z" fill="url(#silk-a)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -18,10; 0,0" dur="14s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 460 280 C 580 140, 690 210, 820 70 C 870 16, 920 50, 960 10 L 960 -40 L 460 -40 Z" fill="url(#silk-b)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 14,-12; 0,0" dur="18s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Subtle optical caustic crest lines -->
+    <g fill="none" stroke="#93c5fd" stroke-opacity="0.20" stroke-width="1.2" filter="url(#blur-fine)">
+      <path d="M 470 286 C 585 168, 700 185, 920 38">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,6; 0,0" dur="12s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 520 295 C 650 185, 750 205, 935 88">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 10,-6; 0,0" dur="15s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Top-left FK Monogram -->
+    <g transform="translate(46, 36)">
+      <rect width="34" height="34" rx="17" fill="#f4f6fa"/>
+      <text x="17" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="-0.4" fill="#0a0c11">FK</text>
+      <text x="48" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9aa3b2">Electrical &amp; Electronics Engineering  ·  Software Developer</text>
+    </g>
+
+    <!-- Right subtle location label -->
+    <text x="854" y="57" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#6c7587">Adana, TR</text>
+
+    <!-- Monumental Name -->
+    <text x="46" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2.4" fill="url(#name-grad)">Furkan Kutlar</text>
+
+    <!-- Bio copy -->
+    <text x="46" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9aa3b2">Building mobile apps, games, and web products — alongside digital circuit design &amp; FPGA.</text>
+
+    <!-- Bottom clean metadata strip -->
+    <line x1="46" y1="216" x2="854" y2="216" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="46" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7ab3ff">furkankutlar.github.io</text>
+    <text x="192" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#6c7587">·</text>
+    <text x="208" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#9aa3b2">Adana Alparslan Türkeş Science &amp; Technology University  ·  B.Sc. EEE</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="274.5" rx="22" fill="none" stroke="rgba(255,255,255,0.11)" stroke-width="1.2"/>
+</svg>
